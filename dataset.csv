@@ -1,0 +1,101 @@
+student_id,student_name,age,gender,gpa,attendance_rate,hours_rendered,tasks_completed,mentor_rating,peer_rating,punctuality_score,communication_score,technical_skills_score,adaptability_score,initiative_score,company_type,ojt_duration_weeks,industry,region,completion_rate,performance_score
+S001,Juan dela Cruz,21,Male,1.5,92.3,480,45,4.2,3.8,88,79,82,85,76,Private,10,IT,NCR,95.0,82.4
+S002,Maria Santos,20,Female,1.2,97.1,500,52,4.8,4.6,95,91,88,90,93,Private,10,Healthcare,Region VII,99.5,91.8
+S003,Pedro Reyes,22,Male,2.0,85.4,420,38,3.7,3.5,80,72,75,78,70,Government,10,Engineering,Region III,88.0,74.6
+S004,Ana Garcia,21,Female,1.4,94.5,490,49,4.5,4.3,92,87,85,88,85,Private,10,Finance,NCR,97.0,87.6
+S005,Carlo Mendoza,23,Male,2.5,78.2,380,32,3.2,3.0,72,65,68,70,62,Government,10,Education,Region IV-A,80.0,67.2
+S006,Liza Flores,20,Female,1.1,98.3,510,55,4.9,4.8,97,94,92,95,96,Private,12,IT,NCR,100.0,94.8
+S007,Mark Villanueva,22,Male,1.8,88.9,450,42,4.0,3.9,85,80,80,83,78,Private,10,Manufacturing,Region VI,91.0,80.2
+S008,Rosa Aquino,21,Female,1.6,91.0,475,46,4.3,4.1,89,83,83,86,80,NGO,10,Social Work,Region XI,93.5,83.8
+S009,Jerome Bautista,24,Male,2.8,72.5,350,28,2.9,2.7,65,58,60,62,55,Government,8,Agriculture,Region II,72.0,60.4
+S010,Kristine Ocampo,20,Female,1.3,96.2,495,51,4.7,4.5,94,90,87,91,91,Private,12,IT,NCR,98.5,90.6
+S011,Dennis Ramos,22,Male,2.2,83.1,410,36,3.5,3.3,77,69,72,74,67,Government,10,Engineering,Region I,85.0,71.8
+S012,Patricia Lim,21,Female,1.5,93.7,485,48,4.4,4.2,91,86,84,87,82,Private,10,Finance,NCR,96.0,86.2
+S013,Raymond Castillo,23,Male,2.3,81.5,400,34,3.4,3.2,75,67,70,72,65,NGO,10,Environmental,Region VIII,83.0,69.4
+S014,Stephanie Cruz,20,Female,1.2,97.5,505,53,4.8,4.7,96,92,90,93,94,Private,12,Healthcare,Region VII,99.8,93.2
+S015,Kenneth Tan,22,Male,1.9,87.3,445,41,3.9,3.7,84,78,79,81,76,Private,10,IT,NCR,90.0,79.2
+S016,Michelle Gonzales,21,Female,1.7,90.1,470,44,4.2,4.0,88,82,82,85,79,Private,10,Marketing,NCR,92.5,82.0
+S017,Ronald Perez,24,Male,3.0,68.4,320,24,2.6,2.4,58,51,53,55,48,Government,8,Agriculture,Region XII,65.0,53.8
+S018,Carla Manalo,20,Female,1.3,95.8,492,50,4.6,4.4,93,89,86,90,90,Private,12,IT,NCR,98.0,90.0
+S019,Edwin Soriano,23,Male,2.4,79.8,390,33,3.3,3.1,73,66,69,71,64,Government,10,Education,Region V,82.0,68.4
+S020,Jasmine Dela Rosa,21,Female,1.6,92.0,478,47,4.3,4.1,90,84,83,86,81,Private,10,Finance,NCR,94.5,84.6
+S021,Francis Navarro,22,Male,2.1,84.6,425,39,3.7,3.6,81,73,76,79,72,Private,10,Engineering,Region III,87.0,75.6
+S022,Bianca Torres,20,Female,1.4,94.9,488,49,4.5,4.3,92,88,86,89,86,Private,12,Healthcare,NCR,97.5,88.2
+S023,Gilbert Hernandez,23,Male,2.6,76.3,370,30,3.1,2.9,69,62,65,67,60,Government,10,Social Work,Region IX,78.0,64.6
+S024,Natalie Diaz,21,Female,1.5,93.2,482,47,4.4,4.2,91,85,84,87,82,Private,10,IT,NCR,95.5,86.0
+S025,Alvin Pascual,22,Male,2.0,86.7,438,40,3.8,3.6,83,76,78,80,74,NGO,10,Environmental,Region IV-B,89.0,77.8
+S026,Sheila Aguilar,20,Female,1.2,97.8,508,54,4.9,4.7,96,93,91,94,95,Private,12,IT,NCR,100.0,94.0
+S027,Manuel Espinosa,24,Male,2.7,74.1,360,29,3.0,2.8,67,60,63,65,57,Government,8,Agriculture,Region X,75.0,62.4
+S028,Camille Reyes,21,Female,1.7,90.5,472,45,4.2,4.0,89,83,82,85,80,Private,10,Finance,NCR,93.0,82.8
+S029,Jonathan Salazar,23,Male,2.2,82.8,415,37,3.6,3.4,78,71,74,76,69,Private,10,Manufacturing,Region VI,86.0,73.2
+S030,Andrea Morales,20,Female,1.3,96.5,496,51,4.7,4.5,94,90,88,91,92,Private,12,Healthcare,Region VII,98.8,91.4
+S031,Roderick Cabrera,22,Male,2.4,80.2,395,34,3.4,3.2,74,67,70,72,65,Government,10,Engineering,Region I,83.5,69.6
+S032,Maricel Orozco,21,Female,1.6,91.8,476,46,4.3,4.1,90,84,83,86,81,Private,10,IT,NCR,94.0,84.2
+S033,Dante Fernandez,23,Male,2.5,77.9,375,31,3.2,3.0,71,64,67,69,62,NGO,10,Social Work,Region VIII,80.5,66.0
+S034,Yvonne Serrano,20,Female,1.4,94.2,486,48,4.5,4.3,92,87,85,88,85,Private,10,Finance,NCR,96.5,87.2
+S035,Ariel Campos,22,Male,1.9,87.8,448,41,4.0,3.8,85,79,79,82,77,Private,10,IT,NCR,91.5,80.0
+S036,Gina Medina,21,Female,1.8,89.3,462,44,4.1,3.9,87,81,81,84,78,Private,10,Marketing,NCR,92.0,81.6
+S037,Nestor Domingo,24,Male,3.2,64.5,300,21,2.3,2.1,52,45,48,50,43,Government,8,Agriculture,Region XII,60.0,48.6
+S038,Lorraine Fuentes,20,Female,1.3,95.5,490,50,4.6,4.4,93,88,87,90,90,Private,12,IT,NCR,97.5,90.2
+S039,Raphael Magno,23,Male,2.3,81.1,405,35,3.5,3.3,76,68,72,74,67,Government,10,Education,Region V,84.0,70.6
+S040,Kristel Bello,21,Female,1.5,93.0,483,47,4.4,4.2,91,85,84,87,82,Private,10,Healthcare,Region VII,95.8,85.8
+S041,Bernard Padilla,22,Male,2.1,84.0,422,38,3.7,3.5,80,73,76,78,71,Private,10,Engineering,Region III,87.5,75.2
+S042,Tiffany Abad,20,Female,1.2,97.2,502,52,4.8,4.6,95,91,89,92,93,Private,12,IT,NCR,99.2,92.4
+S043,Oliver Chua,23,Male,2.6,75.7,368,30,3.1,2.9,70,62,65,67,59,Government,10,Manufacturing,Region VI,77.5,64.0
+S044,Vanessa Limjoco,21,Female,1.7,90.8,474,45,4.2,4.0,89,83,83,85,80,Private,10,Finance,NCR,93.5,83.4
+S045,Simon Albano,22,Male,2.0,86.2,435,40,3.8,3.6,82,75,78,80,73,NGO,10,Environmental,Region IV-A,88.5,77.4
+S046,Diana Ocampo,20,Female,1.4,94.6,487,49,4.5,4.3,92,87,86,89,85,Private,12,Healthcare,NCR,97.0,87.8
+S047,Eugene Valdez,24,Male,2.8,71.8,345,27,2.8,2.6,63,56,59,61,54,Government,8,Agriculture,Region II,70.0,58.8
+S048,Melissa Marquez,21,Female,1.6,91.5,477,46,4.3,4.1,90,84,83,86,81,Private,10,IT,NCR,94.2,84.4
+S049,Adrian Vera,23,Male,2.4,79.4,388,33,3.3,3.1,72,65,69,71,64,Government,10,Social Work,Region IX,81.5,68.0
+S050,Roxanne Dela Pena,20,Female,1.3,96.0,494,51,4.7,4.5,94,90,88,91,91,Private,12,IT,NCR,98.5,91.0
+S051,Noel Guerrero,22,Male,2.2,83.5,412,37,3.6,3.4,78,71,74,76,69,Private,10,Manufacturing,Region VI,86.2,73.4
+S052,Jocelyn Mercado,21,Female,1.8,89.7,465,44,4.1,3.9,87,81,81,84,79,Private,10,Marketing,NCR,92.3,81.8
+S053,Arnold Quizon,23,Male,2.5,77.4,372,31,3.2,3.0,70,63,66,68,61,Government,10,Education,Region V,79.8,65.6
+S054,Pamela Delos Santos,20,Female,1.5,93.4,484,48,4.4,4.2,91,86,85,88,83,Private,10,Finance,NCR,96.2,86.4
+S055,Frederick Policarpio,22,Male,1.9,87.5,447,41,3.9,3.7,84,78,79,81,76,Private,10,IT,NCR,90.8,79.6
+S056,Cecile Buenaventura,21,Female,1.7,90.3,471,45,4.2,4.0,88,82,82,85,79,NGO,10,Social Work,Region VIII,92.8,82.2
+S057,Aldrin Macapagal,24,Male,3.1,66.8,310,22,2.4,2.2,55,48,51,53,46,Government,8,Agriculture,Region XII,62.5,51.2
+S058,Clarissa Batungbakal,20,Female,1.2,97.9,507,53,4.9,4.7,96,92,91,94,95,Private,12,IT,NCR,100.0,93.8
+S059,Marvin Tolentino,23,Male,2.3,80.8,402,35,3.5,3.3,76,68,72,74,67,Government,10,Engineering,Region III,84.2,70.8
+S060,Hannah Ramirez,21,Female,1.6,91.2,475,46,4.3,4.1,90,84,83,86,81,Private,10,Healthcare,Region VII,94.0,84.0
+S061,Renato Villafuerte,22,Male,2.1,84.3,423,38,3.7,3.5,80,73,76,79,71,Private,10,IT,NCR,87.8,75.4
+S062,Arlene Peralta,20,Female,1.4,94.3,486,49,4.5,4.3,92,87,85,88,85,Private,10,Finance,NCR,96.8,87.4
+S063,Danilo Estrada,23,Male,2.6,76.0,370,30,3.1,2.9,70,62,65,67,60,Government,10,Agriculture,Region X,78.2,64.2
+S064,Ivy Regalado,21,Female,1.5,93.1,482,47,4.4,4.2,91,85,84,87,82,Private,10,IT,NCR,95.6,85.9
+S065,Efren Coronado,22,Male,2.0,85.9,432,39,3.8,3.6,82,75,77,80,73,NGO,10,Environmental,Region IV-B,88.2,77.2
+S066,Mylene Concepcion,20,Female,1.3,95.7,491,50,4.6,4.4,93,89,87,90,90,Private,12,Healthcare,NCR,97.8,90.4
+S067,Albert Dionisio,24,Male,2.7,73.8,358,29,3.0,2.8,66,59,62,64,57,Government,8,Agriculture,Region II,74.5,62.0
+S068,Rowena Bulan,21,Female,1.8,89.4,463,44,4.1,3.9,87,81,81,84,79,Private,10,Marketing,NCR,92.1,81.4
+S069,Victorino Salcedo,23,Male,2.4,79.1,387,33,3.3,3.1,72,65,68,70,63,Government,10,Education,Region V,81.2,67.8
+S070,Aileen Mangubat,20,Female,1.4,94.7,488,49,4.5,4.3,92,87,86,89,86,Private,12,IT,NCR,97.2,88.0
+S071,Ricky Geron,22,Male,2.2,83.2,413,37,3.6,3.4,78,71,74,76,68,Private,10,Manufacturing,Region VI,86.0,73.0
+S072,Thelma Palma,21,Female,1.6,91.6,477,46,4.3,4.1,90,84,83,86,81,Private,10,Finance,NCR,94.1,84.3
+S073,Samson Buenaflor,23,Male,2.5,77.6,373,31,3.2,3.0,71,63,66,68,62,NGO,10,Social Work,Region VIII,80.0,65.8
+S074,Peachy Apostol,20,Female,1.5,93.3,483,48,4.4,4.2,91,85,84,87,82,Private,10,Healthcare,Region VII,95.7,86.1
+S075,Leonardo Abella,22,Male,1.9,87.6,448,41,4.0,3.8,85,78,79,82,76,Private,10,IT,NCR,90.9,79.8
+S076,Zenaida Salonga,21,Female,1.7,90.2,471,45,4.2,4.0,88,82,82,85,79,Private,10,Engineering,Region III,92.6,82.0
+S077,Rodolfo Rivas,24,Male,3.0,68.2,322,24,2.6,2.4,59,51,54,56,49,Government,8,Agriculture,Region XII,65.2,54.0
+S078,Sheryl Baluyot,20,Female,1.2,97.6,506,53,4.9,4.7,96,92,90,93,94,Private,12,IT,NCR,99.9,93.6
+S079,Melvin Vizconde,23,Male,2.3,81.2,406,35,3.5,3.3,77,69,72,74,67,Government,10,Education,Region V,84.3,70.8
+S080,Sharon Datingaling,21,Female,1.6,91.3,475,46,4.3,4.1,90,84,83,86,81,Private,10,IT,NCR,94.2,84.2
+S081,Nestor Adriano,22,Male,2.1,84.1,422,38,3.7,3.5,80,73,76,78,71,Private,10,Manufacturing,Region VI,87.6,75.3
+S082,Gemma Cabacungan,20,Female,1.4,94.4,487,49,4.5,4.3,92,87,85,88,85,Private,10,Finance,NCR,96.6,87.3
+S083,Edgar Labrador,23,Male,2.6,75.9,369,30,3.1,2.9,70,62,65,67,60,Government,10,Agriculture,Region X,77.9,64.1
+S084,Lourdes Catapang,21,Female,1.5,93.2,483,48,4.4,4.2,91,85,84,87,82,Private,10,Healthcare,Region VII,95.5,85.8
+S085,Ricardo Basilio,22,Male,2.0,86.0,433,39,3.8,3.6,82,75,78,80,73,NGO,10,Environmental,Region IV-A,88.3,77.3
+S086,Elvie Maranan,20,Female,1.3,95.6,491,50,4.6,4.4,93,89,87,90,90,Private,12,IT,NCR,97.6,90.3
+S087,Dominador Macalino,24,Male,2.8,71.5,344,27,2.8,2.6,63,56,59,61,54,Government,8,Agriculture,Region II,69.8,58.6
+S088,Flordeliza Atienza,21,Female,1.8,89.6,464,44,4.1,3.9,87,81,81,84,79,Private,10,Marketing,NCR,92.2,81.5
+S089,Rogelio Candelario,23,Male,2.4,79.3,388,33,3.3,3.1,72,65,68,71,63,Government,10,Engineering,Region I,81.4,67.9
+S090,Josefina Villanueva,20,Female,1.4,94.5,487,49,4.5,4.3,92,87,86,89,85,Private,12,Healthcare,NCR,97.1,87.9
+S091,Armand Capistrano,22,Male,2.2,83.3,413,37,3.6,3.4,78,71,74,76,69,Private,10,IT,NCR,86.1,73.2
+S092,Rosalinda Ferrer,21,Female,1.6,91.7,477,46,4.3,4.1,90,84,83,86,81,Private,10,Finance,NCR,94.3,84.5
+S093,Bonifacio Quiogue,23,Male,2.5,77.5,373,31,3.2,3.0,71,63,66,68,61,NGO,10,Social Work,Region IX,80.1,65.9
+S094,Cynthia Galang,20,Female,1.5,93.4,484,48,4.4,4.2,91,86,85,88,83,Private,10,IT,NCR,95.8,86.2
+S095,Arsenio Manalac,22,Male,1.9,87.4,446,41,3.9,3.7,84,78,79,81,76,Private,10,Manufacturing,Region VI,90.6,79.4
+S096,Ligaya Ilustrisimo,21,Female,1.7,90.4,471,45,4.2,4.0,88,82,82,85,79,Private,10,Healthcare,Region VII,92.7,82.1
+S097,Conrado Velasco,24,Male,3.1,66.5,308,22,2.4,2.2,55,48,50,52,45,Government,8,Agriculture,Region XII,62.2,50.8
+S098,Maribel Yap,20,Female,1.2,98.0,509,54,4.9,4.8,97,93,91,94,96,Private,12,IT,NCR,100.0,94.2
+S099,Agapito Bustamante,23,Male,2.3,80.9,403,35,3.5,3.3,76,68,72,74,67,Government,10,Education,Region V,84.1,70.7
+S100,Wilhelmina Sagun,21,Female,1.6,91.4,476,46,4.3,4.1,90,84,83,86,81,Private,10,IT,NCR,94.1,84.1
